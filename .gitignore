@@ -1,0 +1,14 @@
+# DB 접속 정보
+**/db.properties
+
+# Eclipse 임시 파일
+.metadata/
+
+# Java 컴파일 결과
+bin/
+build/
+target/
+
+# 운영체제 임시 파일
+.DS_Store
+Thumbs.db
